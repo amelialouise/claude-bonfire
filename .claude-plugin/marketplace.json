@@ -1,0 +1,13 @@
+{
+  "name": "claude-bonfire",
+  "owner": {
+    "name": "amelialouise"
+  },
+  "plugins": [
+    {
+      "name": "bonfire",
+      "source": "./"
+    }
+  ],
+  "description": "A dark fantasy bonfire that shows your Claude Code prompt cache warmth and context fill"
+}
